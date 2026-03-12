@@ -1,0 +1,34 @@
+body {
+    background-color: #b900fd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Courier New', Courier, monospace
+}
+
+.card {
+    background-color: rgb(255, 255, 255);
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba (0,0,0,0.1);
+}
+.card img {
+    width: 100px;
+    border-radius: 50%;
+}
+button {
+    background-color: #ae00ff;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #7d00b7;
+}
